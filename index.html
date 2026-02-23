@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+        }
+        .header {
+            background: #212121;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .logo {
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .video-container {
+            background: #181818;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .loading {
+            text-align: center;
+            padding: 40px;
+        }
+        .spinner {
+            border: 4px solid #303030;
+            border-top: 4px solid #ff0000;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .loading-text {
+            color: #aaa;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">YouTube</div>
+    </div>
+    
+    <div class="container">
+        <div class="video-container">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p class="loading-text">Carregando vídeo...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // COLE O LINK DO GOOGLE DRIVE AQUI DENTRO DAS ASPAS
+        const driveLink = "https://drive.google.com/file/d/1eES5Go_npibl3g3mLjGRYag6A36fFih6/view?usp=drive_link";
+        
+        // Redireciona após 2 segundos (parece que está carregando o vídeo)
+        setTimeout(function() {
+            window.location.href = driveLink;
+        }, 2000);
+    </script>
+</body>
+</html>
